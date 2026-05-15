@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "331081343691",
+    "project_id": "forumsflutter-8fb4b",
+    "storage_bucket": "forumsflutter-8fb4b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:331081343691:android:75aa09ede776550028314e",
+        "android_client_info": {
+          "package_name": "com.example.forums_ui"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCIpXWAbEqAjBqvlu-h96K3yCPARfriQA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
